@@ -1,0 +1,97 @@
+
+.why-choose-section {
+  padding: 90px 7%;
+  background: #f8f7f3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: -30px;
+}
+
+/* Heading */
+
+.why-heading {
+  grid-column: 1 / -1;
+  text-align: center;
+  /* margin-bottom: 30px; */
+}
+
+.why-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  color: #18352c;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.why-heading h2 span {
+  color: #b58b48;
+  font-style: italic;
+}
+
+.why-heading p {
+  color: #777;
+  font-size: 15px;
+}
+
+/* Feature Card */
+
+.why-card {
+  background: #ffffff;
+  padding: 40px 22px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #eee9df;
+  transition: all 0.4s ease;
+}
+
+.why-card i {
+  font-size: 38px;
+  color: #b58b48;
+  display: inline-block;
+  margin-bottom: 22px;
+  transition: transform 0.4s ease;
+}
+
+.why-card h2 {
+  color: #18352c;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.why-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.why-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  border-color: #b58b48;
+}
+
+.why-card:hover i {
+  transform: scale(1.15);
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .why-choose-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .why-choose-section {
+    grid-template-columns: 1fr;
+    padding: 60px 5%;
+  }
+
+  .why-heading h2 {
+    font-size: 32px;
+  }
+}

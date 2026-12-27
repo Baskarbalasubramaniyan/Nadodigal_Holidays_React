@@ -1,0 +1,212 @@
+.navbar {
+    width: 100%;
+    height: 78px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   LOGO SECTION
+================================ */
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+.navbar-logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.navbar-logo h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #173653;
+    letter-spacing: 0.3px;
+    margin: 0;
+    white-space: nowrap;
+    font-family: "Poppins",sans-serif;
+    text-transform: uppercase;
+}
+
+.navbar-logo span{
+    color: #d99b35;
+}
+
+/* ==============================
+   NAVIGATION LINKS
+================================ */
+
+.navbar > div:nth-child(2) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+
+.navbar > div:nth-child(2) a {
+    position: relative;
+    font-family: "Poppins",sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+    color: #263b50;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Hover Color */
+
+.navbar > div:nth-child(2) a:hover {
+    color: #d99b35;
+}
+
+/* Underline Animation */
+
+.navbar > div:nth-child(2) a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #d99b35;
+    transition: width 0.3s ease;
+}
+
+.navbar > div:nth-child(2) a:hover::after {
+    width: 100%;
+}
+
+/* ==============================
+   LOGIN BUTTON
+================================ */
+
+.navbar-auth {
+    flex-shrink: 0;
+}
+
+.navbar-auth button {
+    padding: 11px 23px;
+
+    border: 1px solid #173653;
+    border-radius: 30px;
+
+    background: #173653;
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar-auth button:hover {
+    background: #d99b35;
+    border-color: #d99b35;
+    color: #173653;
+
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   LAPTOP RESPONSIVE
+================================ */
+
+@media (max-width: 1200px) {
+
+    .navbar {
+        padding: 0 3%;
+    }
+
+    .navbar > div:nth-child(2) {
+        gap: 17px;
+    }
+
+    .navbar-logo h3 {
+        font-size: 17px;
+    }
+
+    .navbar > div:nth-child(2) a {
+        font-size: 12px;
+    }
+
+    .navbar-auth button {
+        padding: 10px 16px;
+    }
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding: 12px 4%;
+        gap: 15px;
+    }
+
+    .navbar > div:nth-child(2) {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 10px 0;
+    }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .navbar-logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .navbar-logo h3 {
+        font-size: 15px;
+    }
+
+    .navbar > div:nth-child(2) {
+        gap: 15px;
+        justify-content: flex-start;
+    }
+
+    .navbar > div:nth-child(2) a {
+        font-size: 12px;
+    }
+
+    .navbar-auth button {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+}

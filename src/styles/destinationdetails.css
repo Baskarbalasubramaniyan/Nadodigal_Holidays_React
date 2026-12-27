@@ -1,0 +1,245 @@
+
+/* ================================
+   DESTINATION DETAILS PAGE
+================================ */
+
+.destination-detail {
+  width: 100%;
+  min-height: 100vh;
+  margin-top: -90px;
+  padding: 50px 7%;
+  background: #f8f9fc;
+  color: #202b3c;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ================================
+   HERO IMAGE
+================================ */
+
+.main-image {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 24px;
+  display: block;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ================================
+   IMAGE GALLERY
+================================ */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.gallery img:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ================================
+   DESTINATION TITLE
+================================ */
+
+.destination-detail h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #142b3b;
+  margin: 35px 0 12px;
+  letter-spacing: -1px;
+}
+
+.destination-detail > h2 {
+  color: #c49a43;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+.destination-detail > p {
+  color: #687586;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 900px;
+  margin-bottom: 30px;
+}
+
+/* ================================
+   SECTION HEADINGS
+================================ */
+
+.destination-detail h3 {
+  color: #142b3b;
+  font-size: 25px;
+  font-weight: 700;
+  margin-top: 35px;
+  margin-bottom: 18px;
+}
+
+/* ================================
+   INCLUDES / EXCLUDES
+================================ */
+
+.destination-detail h3 + p {
+  margin-top: 10px;
+}
+
+.destination-detail h3 ~ p {
+  font-size: 15px;
+  color: #536273;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+/* ================================
+   HOVER EFFECT
+================================ */
+
+.destination-detail img {
+  transition: transform 0.35s ease;
+}
+
+.destination-detail img:hover {
+  filter: brightness(0.95);
+}
+
+
+
+.destination-content {
+  padding: 25px 10px;
+}
+
+.include-list,
+.exclude-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.include-list p,
+.exclude-list p {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e9ef;
+  margin: 0;
+}
+
+.include-list p {
+  color: #16834a;
+}
+
+.exclude-list p {
+  color: #d04444;
+}
+
+
+.book-trip-btn {
+  background: linear-gradient(135deg, #c49a43, #e4bd69);
+  color: #142b3b;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: 0.3s ease;
+}
+
+.book-trip-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(196, 154, 67, 0.3);
+}
+
+
+@media (max-width: 600px) {
+  .include-list,
+  .exclude-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ================================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 992px) {
+  .destination-detail {
+    padding: 40px 5%;
+  }
+
+  .main-image {
+    height: 380px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery img {
+    height: 200px;
+  }
+
+  .destination-detail h1 {
+    font-size: 34px;
+  }
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+  .destination-detail {
+    padding: 25px 4%;
+  }
+
+  .main-image {
+    height: 260px;
+    border-radius: 15px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .gallery img {
+    height: 135px;
+    border-radius: 10px;
+  }
+
+  .destination-detail h1 {
+    font-size: 28px;
+    margin-top: 25px;
+  }
+
+  .destination-detail > h2 {
+    font-size: 24px;
+  }
+
+  .destination-detail > p {
+    font-size: 14px;
+  }
+
+  .destination-detail h3 {
+    font-size: 21px;
+  }
+}

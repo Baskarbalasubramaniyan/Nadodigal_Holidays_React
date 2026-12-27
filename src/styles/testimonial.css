@@ -1,0 +1,133 @@
+
+.testimonial-section {
+  padding: 90px 7%;
+  background: #f8f7f3;
+  margin-top: -80px;
+  font-family: "Poppins",sans-serif;
+}
+
+
+
+.testimonial-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #18352c;
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 600;
+
+  margin: 0 auto 18px;
+  border: 3px solid #d5b477;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.testimonial-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.testimonial-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+  color: #18352c;
+  margin-bottom: 15px;
+}
+
+.testimonial-heading p {
+  color: #777;
+  font-size: 15px;
+}
+
+/* Cards Container */
+.testimonial-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: center;
+}
+
+/* Individual Card */
+.testimonial-card {
+  background: #ffffff;
+  padding: 35px 28px;
+  border: 1px solid #eee8dc;
+  border-radius: 12px;
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  border-color: #b58b48;
+}
+
+.testimonial-card h3 {
+  color: #18352c;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.testimonial-card > p:first-of-type {
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+/* Star Ratings */
+.testimonial-stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.testimonial-stars i {
+  color: #c49a50;
+  font-size: 17px;
+}
+
+/* Review */
+.testimonial-card > p:last-child {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .testimonial-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .testimonial-section {
+    padding: 60px 5%;
+  }
+
+  .testimonial-heading h2 {
+    font-size: 30px;
+  }
+
+  .testimonial-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .testimonial-card {
+    padding: 28px 22px;
+  }
+}

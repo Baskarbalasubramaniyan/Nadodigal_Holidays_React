@@ -1,0 +1,283 @@
+
+.enquiry-section {
+  padding: 100px 7%;
+  background: #f8f7f3;
+  font-family: "Poppins",sans-serif;
+  font-weight: 600;
+}
+
+.enquiry-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.enquiry-heading span,
+.contact-tag {
+  color: #b58b48;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.enquiry-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 45px;
+  font-weight: 500;
+  color: #18352c;
+  margin: 15px 0;
+}
+
+.enquiry-heading h2 span {
+  color: #b58b48;
+  font-style: italic;
+}
+
+.enquiry-heading p {
+  color: #777;
+}
+
+/* Main Layout */
+
+.enquiry-main {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  max-width: 1250px;
+  margin: auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.08);
+}
+
+/* Left Contact Section */
+
+.enquiry-contact {
+  background: #18352c;
+  padding: 55px 40px;
+  color: white;
+}
+
+.enquiry-contact h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.contact-description {
+  color: #c7d0ca;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 40px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 50%;
+  background: rgba(181,139,72,0.15);
+  border: 1px solid #b58b48;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d6b36f;
+  font-size: 19px;
+}
+
+.contact-item h4 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.contact-item p {
+  color: #c7d0ca;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Right Form Section */
+
+.enquiry-form-container {
+  background: #ffffff;
+  padding: 50px 40px;
+}
+
+.enquiry-form-container h2 {
+  color: #18352c;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.enquiry-form-container > p {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* Form Grid */
+
+.enquiry-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #18352c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e5e2d9;
+  border-radius: 6px;
+  outline: none;
+  background: #fcfbf8;
+  color: #333;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.form-group input,
+.form-group select {
+  height: 48px;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #b58b48;
+  box-shadow: 0 0 0 3px rgba(181,139,72,0.1);
+  background: #fff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #aaa;
+}
+
+/* Calendar */
+
+.form-group input[type="date"] {
+  color: #555;
+  cursor: pointer;
+  accent-color: #b58b48;
+}
+
+.form-group input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.75;
+  filter: sepia(1) saturate(2) hue-rotate(5deg);
+}
+
+/* Full Width */
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+
+.error {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 6px;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+
+/* Submit Button */
+
+.enquiry-btn {
+  grid-column: 1 / -1;
+  height: 52px;
+  border: none;
+  border-radius: 6px;
+  background: #18352c;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.enquiry-btn:hover {
+  background: #b58b48;
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .enquiry-main {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .enquiry-contact,
+  .enquiry-form-container {
+    padding: 35px 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .enquiry-section {
+    padding: 65px 5%;
+  }
+
+  .enquiry-main {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-contact {
+    padding: 40px 30px;
+  }
+
+  .enquiry-form-container {
+    padding: 35px 25px;
+  }
+
+  .enquiry-heading h2 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .enquiry-form {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width,
+  .enquiry-btn {
+    grid-column: auto;
+  }
+
+  .enquiry-heading h2 {
+    font-size: 29px;
+  }
+}
